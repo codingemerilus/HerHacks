@@ -9,8 +9,6 @@
 
 WhereUAt is a university-focused social app that helps students meet people with shared interests and discover nearby activities. Students create profiles, browse recommended connections, and post plans such as study sessions, sports, or exploring a local café.
 
-> **Hackathon MVP:** Build a working student profile flow, interest-based friend discovery, and activity postings displayed on a map. Treat messaging, automated check-ins, and yearly re-verification as stretch goals unless the core experience is complete.
-
 ## Problem
 
 Starting university can make it difficult to meet people outside existing classes, residences, or friend groups. Students may want company for everyday activities but have no simple way to find other students nearby who are interested.
@@ -25,20 +23,20 @@ Friendr connects students through two complementary experiences:
 
 ## Core features
 
-### MVP
+### Our MVP:
 - Create a student profile with name, short bio, university, study level, program/year, general campus area, and interests.
 - Browse student profiles and see shared interests.
 - Create an activity posting with a title, description, category, date/time, location, and optional participant limit.
 - Browse activity postings and view their locations on a map.
 - Request to join an activity, or otherwise express interest using the simplest working interaction supported by the build.
 
-### Stretch goals
+### Our Stretch goals:
 - Direct messages and activity group chats.
 - Friend Check-In reminders after meeting someone.
 - Yearly student-status re-verification.
 - More advanced Gemini-powered recommendations and posting categorization.
 
-## Technology
+## Technologies We've Used: 
 
 - **Base44:** application UI, data entities, authentication, and backend workflows.
 - **Gemini:** optional AI assistance for matching/categorizing. The app must still work if Gemini is unavailable.
