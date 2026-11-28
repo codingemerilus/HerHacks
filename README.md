@@ -1,4 +1,9 @@
-# Friendr
+# WhereUat
+
+<img width="752" height="909" alt="Screenshot 2026-11-28 at 5 33 02 PM" src="https://github.com/user-attachments/assets/3d540ecb-172f-4e8d-a853-243b653c3394" />
+<img width="763" height="848" alt="Screenshot 2026-11-28 at 5 32 49 PM" src="https://github.com/user-attachments/assets/f205a11b-47bd-45d6-8b0e-3b795b3cd280" />
+<img width="768" height="897" alt="Screenshot 2026-11-28 at 5 32 29 PM" src="https://github.com/user-attachments/assets/a5e987f2-ee87-41de-b38f-218c0d0432cf" />
+
 
 **Find your people. Find your plans. Find your community.**
 
