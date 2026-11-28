@@ -7,7 +7,7 @@
 
 **Find your people. Find your plans. Find your community.**
 
-Friendr is a university-focused social app that helps students meet people with shared interests and discover nearby activities. Students create profiles, browse recommended connections, and post plans such as study sessions, sports, or exploring a local café.
+WhereUAt is a university-focused social app that helps students meet people with shared interests and discover nearby activities. Students create profiles, browse recommended connections, and post plans such as study sessions, sports, or exploring a local café.
 
 > **Hackathon MVP:** Build a working student profile flow, interest-based friend discovery, and activity postings displayed on a map. Treat messaging, automated check-ins, and yearly re-verification as stretch goals unless the core experience is complete.
 
